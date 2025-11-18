@@ -1,16 +1,47 @@
 ---
-
+import BaseLayout from "../Layouts/BaseLayout.astro"
 ---
 
-<html lang="en">
-	<head>
-		<meta charset="utf-8" />
-		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-		<meta name="viewport" content="width=device-width" />
-		<meta name="generator" content={Astro.generator} />
-		<title>Astro</title>
-	</head>
-	<body>
-		<h1>Astro</h1>
-	</body>
-</html>
+<BaseLayout title="Simple Coffee Listing | devChallenges.io">
+	
+	<section class="hero"></section>
+
+	<main class="container">
+		
+		<header class="collection-header">
+			<div class="header-bg">
+				<h1>Our Collection</h1>
+				<p>
+					Introducing our Coffe Colection, a selection of unique coffees from different roast types and origins, expertly roasted in small batches and shipped fresh weekly.
+				</p>
+			</div>
+
+			<div class="filter-buttons">
+				<button class="active">All Products</button>
+				<button>Available Now</button>
+			</div>
+		</header>
+
+		<section class="card-section">
+			<div class="cards-grid">
+				<article class="card">
+					<div class="card-image">
+						<p class="badge">Popular</p>
+					</div>
+					
+					<div class="card-info">
+						<p class="card-name">Cappuccino</p>
+						<p class="card-price">$5.20</p>
+					</div>
+
+					<div class="card-rating">
+						<svg></svg>
+						<p class="rate">4.7</p>
+						<p class="votes">(65 votes)</p>
+					</div>
+				</article>
+			</div>
+		</section>
+	</main>
+</BaseLayout>
+

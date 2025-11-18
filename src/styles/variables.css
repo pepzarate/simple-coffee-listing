@@ -1,0 +1,21 @@
+:root {
+  --font-base: "DM Sans", sans-serif;
+
+  --color-bg: #111315;
+  --color-card: #1B1D1F;
+  --color-text: #FEF7EE;
+  --color-muted: #6F757C;
+  --color-accept: #BEE3CC;
+  --color-reject: #ED735D;
+  
+
+  --color-accent: #F6C768;
+  --color-accent-muted: #ffe9a6;
+
+  --radius: 12px;
+
+  --max-width: 1200px;
+  --spacing: 16px;
+
+  --opacity-muted: 0.75;
+}
